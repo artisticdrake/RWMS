@@ -1,0 +1,20 @@
+# Python dependencies for Rainwater Monitoring System
+
+# Computer Vision
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# OCR
+pytesseract>=0.3.8
+
+# Email (included in Python standard library)
+# smtplib - standard library
+# email - standard library
+
+# Optional: Enhanced logging
+# colorlog>=6.0.0
+
+# System requirements (install via apt):
+# - tesseract-ocr
+# - ffmpeg
+# - vlc (for RTSP testing)
