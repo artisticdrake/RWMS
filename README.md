@@ -278,21 +278,21 @@ tesseract test_image.png output
 
 ## Future Enhancements
 
-- [ ] Database storage for historical data
-- [ ] Web dashboard for visualization
-- [ ] Multiple camera support
-- [ ] SMS notifications
-- [ ] Cloud storage integration
-- [ ] Machine learning for anomaly detection
-- [ ] Water quality monitoring
+-  Database storage for historical data
+-  Web dashboard for visualization
+-  Multiple camera support
+-  SMS notifications
+-  Cloud storage integration
+-  Machine learning for anomaly detection
+-  Water quality monitoring
 
 ## License
 
-This project is provided as-is for educational and personal use.
+This project is for educational use only.
 
-## Contributing
+## Contributors
 
-Contributions welcome! Please feel free to submit issues or pull requests.
+Preetham Prathipati
 
 ## Acknowledgments
 
@@ -314,7 +314,5 @@ For issues or questions:
 - **v1.0** (Original): Initial implementation
 
 ---
-
-**Status**: Production Ready ✅
 
 **Last Updated**: December 2024
